@@ -1,0 +1,171 @@
+{
+    "intents":[
+        {
+            "tag": "programming",
+            "patterns": [
+                "What is programming?", 
+                "Define programming", 
+                "Explain programming",
+                "What does programming mean?",
+                "how many types of programming are there?",
+                "What are the different types of programming?"
+            ],
+            "responses": [
+                "Programming is the process of creating a set of instructions that tell a computer how to perform a task.",
+                "Programming involves writing code in various programming languages to build software applications.",
+                "It is the art of designing and implementing algorithms to solve problems using computers.",
+                "there are different types of programming, including procedural programming, object-oriented programming, and functional programming."
+            ]
+        },
+        {   
+            "tag": "artificial_intelligence",
+            "patterns": [
+                "What is artificial intelligence?", 
+                "Define AI", 
+                "Explain artificial intelligence",
+                "What does AI mean?",
+                "how many types of AI are there?",
+                "What are the different types of AI?"
+            ],
+            "responses": [
+                "Artificial intelligence (AI) is the simulation of human intelligence in machines that are programmed to think and learn like humans.",
+                "AI involves creating algorithms and models that enable computers to perform tasks that typically require human intelligence.",
+                "It encompasses various subfields such as machine learning, natural language processing, and computer vision.",
+                "there are different types of AI, including narrow AI, general AI, and superintelligent AI."
+            ]
+        },
+        {
+            "tag": "cybersecurity",
+            "patterns": [
+                "What is cybersecurity?", 
+                "Define cybersecurity", 
+                "Explain cybersecurity",
+                "What does cybersecurity mean?",
+                "how many types of cybersecurity are there?",
+                "What are the different types of cybersecurity?"
+            ],
+            "responses": [
+                "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks.",
+                "It involves safeguarding sensitive information and ensuring the confidentiality, integrity, and availability of data.",
+                "there are different types of cybersecurity, including network security, application security, and endpoint security."
+            ]
+        },
+        {
+            "tag": "education",
+            "patterns": [
+                "What is education?", 
+                "Define education", 
+                "Explain education",
+                "What does education mean?",
+                "how many types of education are there?",
+                "What are the different types of education?",
+                "what we can achieve through education?"
+            ],
+            "responses": [
+                "Education is the process of facilitating learning, or the acquisition of knowledge, skills, values, beliefs, and habits.",
+                "It involves the systematic instruction and training of individuals to develop their intellectual and practical capabilities.",
+                "there are different types of education, including formal education, informal education, and non-formal education.",
+                "We can achieve personal growth, career advancement, and societal development through education."
+            ]
+        },
+        {
+            "tag": "healthcare",
+            "patterns": [
+                "What is healthcare?", 
+                "Define healthcare", 
+                "Explain healthcare",
+                "What does healthcare mean?",
+                "Why Healthcare is important for everyone?"
+            ],
+            "responses": [
+                "Healthcare is the maintenance or improvement of health through the prevention, diagnosis, treatment, and management of illness and injury.",
+                "It involves a wide range of services provided by medical professionals to promote well-being and address health issues.",
+                "Healthcare is important for everyone as it ensures access to medical care, improves quality of life, and helps prevent the spread of diseases."
+            ]
+        },
+        {
+            "tag": "interview_preparation",
+            "patterns": [
+                "How to prepare for an interview?", 
+                "What are the best tips for interview preparation?", 
+                "Explain interview preparation",
+                "What does interview preparation mean?",
+                "how many types of interview preparation are there?",
+                "What are the different types of interview preparation?"
+            ],
+            "responses": [
+                "Interview preparation involves researching the company, practicing common interview questions, and preparing your own questions to ask the interviewer.",
+                "It's important to dress professionally, arrive on time, and bring copies of your resume and any other relevant documents.",
+                "There are different types of interview preparation, including behavioral interview preparation and technical interview preparation."
+            ]
+        },
+        {
+            "tag": "sports",
+            "patterns": [
+                "What is sports?", 
+                "Define sports", 
+                "Explain sports",
+                "What does sports mean?",
+                "What we can achieve in sports?"
+            ],
+            "responses": [
+                "Sports is an activity that involves physical exertion and skill, often in a competitive context.",
+                "It promotes physical fitness, mental well-being, and social interaction.",
+                "Through sports, we can achieve personal growth, teamwork, and a sense of accomplishment."
+            ]
+        },
+        {
+            "tag": "travel",
+            "patterns": [
+                "What is travel?", 
+                "Define travel", 
+                "Explain travel",
+                "What does travel mean?",
+                "Why travel is important for everyone?",
+                "Which is the best spot for traveling?"
+            ],
+            "responses": [
+                "Travel is the movement of people between distant geographical locations, often for leisure, business, or exploration.",
+                "It allows individuals to experience new cultures, cuisines, and landscapes, broadening their perspectives.",
+                "Travel is important for everyone as it promotes personal growth, relaxation, and a deeper understanding of the world.",
+                "The best spot for traveling can vary depending on personal preferences, but places like Paris, Tokyo, and New York are often considered top destinations for their unique attractions and experiences."
+            ]
+        },
+        {
+            "tag": "music",
+            "patterns": [
+                "What is music?", 
+                "Define music", 
+                "Explain music",
+                "What does music mean?",
+                "How i can learn music?",
+                "who is best musician in the world?"
+            ],
+            "responses": [
+                "Music is an art form and cultural activity that involves organized sound, often with rhythm, melody, and harmony.",
+                "It serves as a means of expression, communication, and entertainment, evoking emotions and connecting people across cultures.",
+                "Music is important for everyone as it can enhance mood, reduce stress, and foster creativity and social bonding.",
+                "To learn music, one can take lessons from a music teacher, practice regularly, study music theory, and explore different genres and instruments.",
+                "The title of the best musician in the world is subjective and can vary based on personal taste and musical preferences. Some widely acclaimed musicians include Ludwig van Beethoven, Wolfgang Amadeus Mozart, and contemporary artists like Beyoncé and Ed Sheeran."
+            ]
+        },
+        {
+            "tag": "movies",
+            "patterns": [
+                "What is movies?", 
+                "Define movies", 
+                "Explain movies",
+                "What does movies mean?",
+                "How i can become a movie star?",
+                "who is best actor in the world?"
+            ],
+            "responses": [
+                "Movies, also known as films or motion pictures, are a form of visual storytelling that combines moving images, sound, and narrative to entertain, inform, or inspire audiences.",
+                "They can encompass various genres, styles, and formats, ranging from feature films to documentaries and animated productions.",
+                "Movies are important for everyone as they provide entertainment, cultural insights, and opportunities for emotional connection and reflection.",
+                "To become a movie star, one can pursue acting classes, gain experience through theater or independent films, build a professional portfolio, and network within the entertainment industry.",
+                "The title of the best actor in the world is subjective and can vary based on personal taste and performance preferences. Some widely acclaimed actors include Meryl Streep, Daniel Day-Lewis, and Denzel Washington."
+            ]
+        }
+    ]
+}
